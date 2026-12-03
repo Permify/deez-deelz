@@ -63,6 +63,7 @@ Find the tool category you need.
 | Click Up | $3,000.00 | https://clickup.com/ | [Apply Now](https://clickup.com/teams/startup) |
 | Coda | $1,000.00 | https://coda.io/ | [Apply Now](https://coda.io/for/startups) |
 | Notion | $1,000.00 | https://notion.so | [Apply Now](https://www.notion.so/startups) |
+| Taskade | $36.00 | https://www.taskade.com/pricing | [Redeem CYBER](https://www.taskade.com/pricing) |
 | Miro | $1,000.00 | https://miro.com/ | [Apply Now](https://miro-survey.typeform.com/to/Elf8mBUy) |
 | Miro | $1,000.00 | https://miro.com/ | [Apply Now](https://miro-survey.typeform.com/to/Elf8mBUy) |
 
